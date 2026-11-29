@@ -22,7 +22,7 @@
 
 **6h**
 
-so here i actually planned the idea abt bloop i took inspiration from yt video and also asked ai to help me get the idea then i started making the pcb which wasnt complicated and writing the code was the most annoying part and took to much time for me if u guys wht it to be simple u can follow tutorial like me
+so here i actually planned the idea abt bloop i took inspiration from yt video and also asked ai to help me get the idea then i started making the pcb which wasnt complicated and writing the code was the most annoying part and took to much time for me if u guys wht it to be simple u can follow tutorial like me 
 
 ![Screenshot 2026-11-02 000103](https://halflife.hackclub-assets.com/sessions/EMj7OOJJEoRobI2cOU9tmZbKMZE2QmsM/f6b3034bcd3a0b3cb12e34094b6009478d6d6d2bcd06dbd60fd8964e6be299d4.png)
 
@@ -34,5 +34,5 @@ so here i actually planned the idea abt bloop i took inspiration from yt video a
 
 ![Screenshot 2026-10-31 210730](https://halflife.hackclub-assets.com/sessions/EMj7OOJJEoRobI2cOU9tmZbKMZE2QmsM/e3f362c6777365c2b8a44dd14c405d28e35a5c5818e0dd2f6dfb7ccfd33f96cc.png)
 
-![Screenshot 2026-10-31 175651](https://halflife.hackclub-assets.com/sessions/EMj7OOJJEoRobI2cOU9tmZbKMZE2QmsM/6ba3414aeef1859eb7251e2a260ae21abbbbdbe4c1e5492a2d85d412f9da5f26.png)
+![Screenshot 2026-10-31 175651](https://halflife.hackclub-assets.com/sessions/EMj7OOJJEoRobI2cOU9tmZbKMZE2QmsM/6ba3414aeef1859eb7251e2a260ae21abbbbdbe4c1e5492a2d85d412f9da5f26.png) 
 this were the errors i faced which was solved easily
